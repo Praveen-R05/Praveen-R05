@@ -78,47 +78,29 @@ class PraveenR:
 
 ---
 
-<!-- GITHUB STATS — using anuraghazra stable instance, theme only (no custom bg overrides) -->
-## 📊 GitHub Stats
+<!-- SECTION 1 REPLACEMENT: CERTIFICATIONS WALL -->
+## 📜 Certifications & Courses
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Praveen-R05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveen-R05&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+<div align="center">
 
-<br/>
+| 🏅 Certificate | 🏛️ Issuer | 🌟 Level |
+|:---|:---|:---:|
+| Semiconductor Devices | NPTEL / IIT | 🥇 Elite + Silver |
+| IoT (Internet of Things) | NPTEL / IIT | 🥇 Elite |
+| PCB Design with CAD Software | NPTEL / IIT | 🥇 Elite |
+| Rapid Manufacturing | NPTEL / IIT | 🥇 Elite |
+| CCNA — Networking, Routing & Security | Cisco Networking Academy | ✅ Completed |
+| Python Essentials | Cisco Networking Academy | ✅ Completed |
+| Cybersecurity Fundamentals | Cisco Networking Academy | ✅ Completed |
+| Modern AI | Cisco Networking Academy | ✅ Completed |
+| Cloud Computing | AWS Academy | ✅ Completed |
+| Machine Learning | AWS Academy | ✅ Completed |
+| Generative AI | AWS Academy | ✅ Completed |
+| EV Design & Control | Easwari EEC — Honors Track | ✅ Completed |
+| Hybrid Systems & Automotive Drives | Easwari EEC — Honors Track | ✅ Completed |
+| Energy Storage Systems | Easwari EEC — Honors Track | ✅ Completed |
 
----
-
-<!-- STREAK STATS — demolab.com, theme only -->
-## 🔥 Streak Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Praveen-R05&theme=tokyonight&hide_border=true" />
-</p>
-
-<br/>
-
----
-
-<!-- ACTIVITY GRAPH -->
-## 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Praveen-R05&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-</p>
-
-<br/>
-
----
-
-<!-- TROPHY WALL — ryo-ma stable repo -->
-## 🏆 Trophy Wall
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Praveen-R05&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" />
-</p>
+</div>
 
 <br/>
 
